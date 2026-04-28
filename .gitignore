@@ -1,0 +1,11 @@
+node_modules
+coverage
+dist
+build
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+*.log
+backend/.env
+frontend/.env
